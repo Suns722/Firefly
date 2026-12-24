@@ -9,7 +9,7 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.avif",
 
 	// 名字
-	name: "闹仔722",
+	name: "Sun722",
 
 	// 个人签名
 	bio: "Maybe not today,maybe not tomorrow,maybe not next month,but one day,I will be the champions.",

@@ -42,7 +42,7 @@ const pages = resolvePageToggles({
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "闹仔",
+	title: "Sun722",
 
 	// 站点副标题
 	subtitle: "nowknow",
@@ -56,7 +56,7 @@ export const siteConfig: SiteConfig = {
 
 	// 站点关键词
 	keywords: [
-		"闹仔",
+		"Sun722",
 		"Fuwari",
 		"Astro",
 		"ACGN",
@@ -116,7 +116,7 @@ export const siteConfig: SiteConfig = {
 			alt: "logo",
 		},
 		// 导航栏标题
-		title: "闹仔 Blog",
+		title: "Sun722 Blog",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
 		widthFull: false,
 		// 导航菜单对齐方式，left：左对齐，center：居中
