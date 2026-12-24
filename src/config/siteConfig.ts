@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "nowknow",
 
 	// 站点 URL
-	site_url: "https://394000.xyz",
+	site_url: "https://suns722-blog.vercel.app",
 
 	// 站点描述
 	description:
