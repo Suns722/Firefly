@@ -1,6 +1,6 @@
 ---
 title: "【AI生成】心流、轨道与每天的一小步"
-published: 2026-12-25 09:30:00
+published: 2026-10-03
 updated: 2026-12-25
 description: "从心流时刻、选科与考研的岔路，到金字塔形的模具，再到每天十五分钟只做“我想”的事。"
 image: "./images/ai-flow-track-cover.jpg"

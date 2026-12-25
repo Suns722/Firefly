@@ -1,6 +1,6 @@
 ---
 title: "【AI生成】迷雾中先迈步的人"
-published: 2026-12-25 09:00:00
+published: 2026-10-07
 updated: 2026-12-25
 description: "从既定剧本、金字塔模具到西西弗斯：普通人如何在缝隙里守住不被计时的清醒与同行者。"
 image: "./images/ai-fog-walker-cover.jpg"

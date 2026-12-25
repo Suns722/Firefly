@@ -1,6 +1,6 @@
 ---
 title: "【AI生成】一首歌引发的深夜追问"
-published: 2026-12-25 10:00:00
+published: 2026-09-29
 updated: 2026-12-25
 description: "一首老歌和评论区里的两句话，引出一个深夜追问：我们羡慕的到底是跑车，还是不被计时的自由。"
 image: "./images/ai-song-midnight-cover.jpg"
